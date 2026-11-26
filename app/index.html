@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hearth &amp; Ledger — Household Budget</title>
+<meta name="description" content="Hearth &amp; Ledger is a household budget site: plan the month, track every dollar, pay every bill on time, and grow the family's savings.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#/">
+      <span class="brand-mark" aria-hidden="true">⌂</span>
+      <span class="brand-text"><strong>Hearth &amp; Ledger</strong><small>Household budget, kept simple</small></span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#/" data-nav="dashboard">Dashboard</a>
+      <a href="#/budget" data-nav="budget">Budget</a>
+      <a href="#/transactions" data-nav="transactions">Transactions</a>
+      <a href="#/bills" data-nav="bills">Bills</a>
+      <a href="#/goals" data-nav="goals">Goals</a>
+      <a href="#/reports" data-nav="reports">Reports</a>
+    </nav>
+    <div class="month-picker">
+      <label for="monthSelect">Month</label>
+      <select id="monthSelect" aria-label="Choose month">
+        <option value="2026-11" selected>November 2026</option>
+        <option value="2026-10">October 2026</option>
+        <option value="2026-09">September 2026</option>
+      </select>
+    </div>
+  </div>
+</header>
+
+<main id="view" class="wrap" aria-live="polite"></main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p><strong>Hearth &amp; Ledger</strong> — a household budget planner for one family, kept on this device. Your figures never leave your browser: everything is stored locally and works offline.</p>
+    <p class="footer-note">Sample household data for November 2026 · Income $5,240 · Planned spending $4,631 · Add a transaction and watch the totals move.</p>
+    <nav aria-label="Footer navigation">
+      <a href="#/">Dashboard</a>
+      <a href="#/budget">Budget</a>
+      <a href="#/transactions">Transactions</a>
+      <a href="#/bills">Bills</a>
+      <a href="#/goals">Goals</a>
+      <a href="#/reports">Reports</a>
+    </nav>
+  </div>
+</footer>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
